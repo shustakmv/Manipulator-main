@@ -287,6 +287,9 @@ void loop() {
     int numm = Key - '0';
     if (PreviousNumber > 0)
     {
+      PreviousNumber = PreviousNumber * 10 + numm;
+    }
+    else{
       
     }
   }
